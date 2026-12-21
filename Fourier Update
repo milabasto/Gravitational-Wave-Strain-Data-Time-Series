@@ -15,6 +15,7 @@ However, since my program has a max element display of 70,000, it would skip abo
 
 Fourier Transform
 
+
 FFT (Fast Fourier Transform)- An algorithm that calculates discrete fourier transform much faster. FFT is also a divide and conquer algorithm with O(n log n) efficiency.
 It splits a array of size n into two smaller arrays of size n/2, separating the even index coefficients, and odd indeed coefficients and recursively computes DFT on both even and odd subarray until reaching base cases of size 1. 
 Then it merges the two half sized DFT into a full size array in O(n). 
