@@ -1,4 +1,4 @@
-Updates - I am currently working on processing data with FFT. I wanted to clarify some technical features:
+Updates - I am currently working on processing data with FFT. 
 
 FFT without filtering (Version 3.1)
 - Since LIGO strain data h(t) consists of real numbers, FFT mirrors itself around the Nyquist frequency (half the sampling rate). Upper boundary at 2,185 Hz is acting as the mirror edge, which is why 531 Hz + 1648 Hz = 2179 Hz and 788 Hz + 1367 Hz = 2155 Hz.  There is also a 0 Hz Peak because raw LIGO data has massive low frequency seismic noise.
