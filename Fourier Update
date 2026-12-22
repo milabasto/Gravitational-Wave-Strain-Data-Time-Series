@@ -1,9 +1,21 @@
 Updates - I am currently working on processing data with FFT. I wanted to clarify some technical features:
 
+FFT without filtering (Version 3.1)
+- Since LIGO strain data h(t) consists of real numbers, FFT mirrors itself around the Nyquist frequency (half the sampling rate). Upper boundary at 2,185 Hz is acting as the mirror edge, which is why 531 Hz + 1648 Hz = 2179 Hz and 788 Hz + 1367 Hz = 2155 Hz.  There is also a 0 Hz Peak because raw LIGO data has massive low frequency seismic noise.
+- Spectral Leakage - A chunk of time series data is equivalent to applying a rectangular window. 
+- Real LIGO Violin Modes - The remaining peaks, specifically around 500–530 Hz and 788 Hz, are actual physical features in LIGO data and they are the resonant modes.
+
+
+
+
+
+
+Other:
 Sampling Rate - I used a sampling rate of 4,096 Hz. A standard 32 second strain file contains 32 times 4,096 = 131,072 data points. 
 Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,096 Hz
 
 Sampling rate is for Nyquist frequency while recording duration (32 seconds) is for frequency resolution. Frequency resolution depends on how long you record, not how frequent you sample. 
+
 
 Nyquist frequency - This would be the highest frqeuency that can be reconstructed. To keep the visualization working, a downsampled dataset would lower the Nyquist frqeuency. 
 
