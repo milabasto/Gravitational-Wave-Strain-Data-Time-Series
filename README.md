@@ -2,6 +2,11 @@ Overview: I built a project that takes in raw GWOSC strain data locally on a my 
 
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
+
+  Copyright 2026 Mila Basto. All Rights Reserved. Unauthorized copying, modification, distribution, or use of this file, is strictly prohibited. 
+
+
+
 GWOSC (Gravitational Wave Open Science Center) is the official public repository that contains open data from LIGO, Virgo, and KAGRA events. The actual GWOSC catalog of data that I used in this project can be accessed here:
 https://gwosc.org/eventapi/html/GWTC/ 
 
