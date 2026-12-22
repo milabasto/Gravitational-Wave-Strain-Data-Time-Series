@@ -13,7 +13,8 @@ Essentially higher frequencies can be disguised as lower frequencies. GWOSC alre
 GW Range - Most binary black hole merges chirp between 35 Hz to 350 Hz. Since 350 Hz is less than 2,048 Hz, the 4,096 Hz dataset still captures the full merger. 
 However, since my program has a max element display of 70,000, it would skip about every second data point. The new Nyquist frequency would be 1,024 Hz. 
 
-Fourier Transform
+Fourier Transform - Raw data led to a spike around 0 Hz since 0 Hz is the average of the sliced time series window. However, processed data shouldn't have a spike at 0 Hz.
+Spikes are present from detector noise and spectral leakage.
 
 
 FFT (Fast Fourier Transform)- An algorithm that calculates discrete fourier transform much faster. FFT is also a divide and conquer algorithm with O(n log n) efficiency.
