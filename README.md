@@ -1,5 +1,5 @@
 ## GWOSC Strain Data Visualization 
-Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. I built a project that takes in raw GWOSC strain data locally on a my laptop before creating this GitHub repo. 
+I modeled gravitational wave strain \(h(t)\) as a uniformly sampled array, and built a local pipeline to process raw GWOSC data before uploading on GitHub.
 
 ## Visualization 
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
