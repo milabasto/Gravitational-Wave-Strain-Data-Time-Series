@@ -1,5 +1,5 @@
-## GWOSC Strain Data Overview - Copyright 2026 Mila Basto - All Rights Reserved
-Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. I built a project that takes in raw GWOSC strain data locally on a my laptop before creating this GitHub repo. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. 
+## GWOSC Strain Data Visualization 
+Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. I built a project that takes in raw GWOSC strain data locally on a my laptop before creating this GitHub repo. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. Copyright 2026 Mila Basto - All Rights Reserved
 
 
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
