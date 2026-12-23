@@ -1,5 +1,5 @@
 ## GWOSC Strain Data Visualization 
-I modeled 4,096 Hz (GWOSC) LIGO gravitational wave strain h(t) as a uniformly sampled array, and built a local pipeline to process raw GWOSC data before uploading on GitHub.
+I modeled 4,096 Hz LIGO gravitational wave strain data as a uniformly sampled array. I also built a local project to process raw GWOSC data before uploading on GitHub.
 
 ## Visualization 
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
