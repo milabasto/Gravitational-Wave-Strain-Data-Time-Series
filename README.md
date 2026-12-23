@@ -1,18 +1,16 @@
-(Copyright 2026 Mila Basto - All Rights Reserved)
-Overview: I built a project that takes in raw GWOSC strain data locally on a my laptop before creating this GitHub repo. Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. 
+# GWOSC (Gravitational Wave Open Science Center) 
+
+## Overview
+I built a project that takes in raw GWOSC strain data locally on a my laptop before creating this GitHub repo. Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. (Copyright 2026 Mila Basto - All Rights Reserved)
 
 
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
 
-
-# GWOSC (Gravitational Wave Open Science Center)
-
-GWOSC (Gravitational Wave Open Science Center) is the official public repository that contains open data from LIGO, Virgo, and KAGRA events. The actual GWOSC catalog of data that I used in this project can be accessed here: https://gwosc.org/eventapi/html/GWTC/
-
 ---
 
 ## Event Catalog & Interferometer Identification
+GWOSC (Gravitational Wave Open Science Center) is the official public repository that contains open data from LIGO, Virgo, and KAGRA events. The actual GWOSC catalog of data that I used in this project can be accessed here: https://gwosc.org/eventapi/html/GWTC/
 
 You can click on the event name in the catalog for more information. Each file is tagged with the corresponding interferometer. H1 - LIGO Hanford, L1 - LIGO Livingston, V1 - Virgo, K1 - KAGRA, G1 - GEO600, etc. H1 = Primary Interferometer (4 km) , H2 = Secondary Interferometer (2km) for LIGO Hanford, etc.
 
