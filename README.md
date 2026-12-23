@@ -2,7 +2,7 @@
 Copyright 2026 Mila Basto - All Rights Reserved
 Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. I built a project that takes in raw GWOSC strain data locally on a my laptop before creating this GitHub repo. 
 
-## Visualization (Prototype 2.0)
+## Visualization (Version 2.0, Version 3.1 in progress)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
 ---
