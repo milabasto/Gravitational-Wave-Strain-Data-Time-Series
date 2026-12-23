@@ -22,9 +22,9 @@ You can click on the event name in the catalog for more information. Each file i
 
 LIGO samples data at either 4,096 Hz or 16,384 Hz (2^12 or 2^14 measurements every second) as powers of two are more computationally efficient and cover the entire sensitivity range for most black hole mergers. The code written for the CSV sample works only on 4,096 Hz due to browser limitations as 16,384 Hz led to constant crashes.
 
-### Prototype Version 2.0
+### Prototype Version 2.0 + Version 3.1
 
-Prototype Version 2.0 (as of Nov 2026) contains no filtering or noise reduction so currently the graph displays noise. Typically, features like bandpass filtering, whitening, and others are utilized to visualize the actual chirp from a passing gravitational wave.
+Prototype Version 2.0 (as of Nov 2026) contains no filtering or noise reduction so currently the graph displays noise. Typically, features like bandpass filtering, whitening, and others are utilized to visualize the actual chirp from a passing gravitational wave. Version 3.1 (as of Dec 2026) includes FFT. 
 
 ---
 
