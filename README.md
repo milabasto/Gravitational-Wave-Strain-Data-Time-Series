@@ -1,5 +1,5 @@
 ## Gravitational Wave Strain Data Visualization from Binary Black Hole Mergers
-I modeled 4,096 Hz LIGO gravitational wave strain data as a uniformly sampled array using datasets from the Gravitational Wave Open Science Center (GWOSC). I also built a local project to process raw GWOSC data before uploading on GitHub.
+I modeled 4,096 Hz LIGO gravitational wave strain data with pure JS/HTML/CSS using datasets from the Gravitational Wave Open Science Center (GWOSC). I also built the local project to process raw GWOSC data before uploading on GitHub.
 
 ## Visualization on Version 2.0
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
