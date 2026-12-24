@@ -1,19 +1,16 @@
 ## Gravitational Wave Strain Data Visualization from Binary Black Hole Mergers
 Since there are no tutorials for doing LIGO signal processing in JS/HTML, this was done from scratch. I modeled 4,096 Hz LIGO gravitational wave strain data with pure JS/HTML/CSS using datasets from the Gravitational Wave Open Science Center (GWOSC). I also built the local project to process raw GWOSC data before uploading on GitHub. 
-Version 1.0 (Static Images)
-Version 2.0 (Interactive visual without filtering or FFT)
-Version 3.0/3.1 (original FFT/no filtering/leads to mirror image across Nyquist frequency)
-Version 3.2 (FFT/bandpass filter/full render) in progress
 
-## Visualization on Version 3.2 (Data + Basic Filter + FFT)
+## Visualization on Version 3.2 (Data + Basic Filter + FFT + full render)
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
-## Visualization on Version 3.1 (FFT mirroring)
+## Visualization on Version 3.1 (FFT mirroring across Nyquist frequency)
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/98c29079-1f24-4e47-bea1-2af2920f5b99" />
 
-## Visualization on Version 2.0 (Raw Data + Zoom)
+## Visualization on Version 2.0 (Raw Data + Zoom without filtering or FFT)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
+## Version 1.0 (Static Images)
 ---
 
 ## Event Catalog & Interferometer Identification
