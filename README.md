@@ -8,7 +8,7 @@ Since there are no tutorials for doing LIGO signal processing in JS/HTML, this w
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
 
-## Visualization on Version 2.0 (Raw Data + Zoom Feature without filtering or FFT)
+## Visualization on Version 2.0 (Raw Data + Zoom Feature without FFT)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
 ## Version 1.0 (Static Images - GW151226 H1 Strain)
