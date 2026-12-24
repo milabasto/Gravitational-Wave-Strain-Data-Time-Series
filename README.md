@@ -5,12 +5,13 @@ Version 2.0 (Interactive visual without filtering or FFT)
 Version 3.0/3.1 (original FFT/no filtering/leads to mirror image across Nyquist frequency)
 Version 3.2 (FFT/bandpass filter/full render) in progress
 
-## Visualization on Version 3.2 
+## Visualization on Version 3.2 (Data + Basic Filter + FFT)
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
+## Visualization on Version 3.1 (FFT mirroring)
+<img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/98c29079-1f24-4e47-bea1-2af2920f5b99" />
 
-
-## Visualization on Version 2.0
+## Visualization on Version 2.0 (Raw Data + Zoom)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
 ---
