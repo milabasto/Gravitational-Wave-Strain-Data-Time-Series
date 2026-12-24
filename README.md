@@ -1,4 +1,4 @@
-## Gravitational Wave Strain Data Visualization 
+## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2...
 Since there are no tutorials for doing LIGO signal processing in JS/HTML, this was done from scratch and required a lot of updates. Below is my journey in trying to understand, debug, and model gravitational wave strain data as a first-year undergraduate student. I worked with 4,096 Hz LIGO gravitational wave strain data with pure JS/HTML/CSS using datasets from the Gravitational Wave Open Science Center (GWOSC). I also built the local project to process raw GWOSC data before uploading on GitHub. 
 
 ## Visualization on Version 3.2 (FFT + linear scale (needs to be log) + no windowing)
