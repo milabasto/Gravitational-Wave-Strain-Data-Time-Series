@@ -42,7 +42,7 @@ Prototype Version 2.0 (as of Nov 2026) contains no filtering or noise reduction 
 
 ## File Formats & Data Processing
 
-GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Frame). HDF format can be quite common for large datasets while GWF is used by real researchers working in this field. I used a file converter into CSV which is a better format but is worse for rendering large amounts of data. 
+GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Frame). 
 
 ---
 
