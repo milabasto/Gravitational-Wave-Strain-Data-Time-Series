@@ -11,7 +11,7 @@ Since there are no tutorials for strain processing of binary black hole mergers 
 ## Visualization on Version 2.0 (Raw Data + Zoom Feature with Chart.js)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
-## Version 1.0 (Static Images - GW151226 H1 Strain + Raw Strain Data + 99 percent noise!)
+## Version 1.0 (Static Images - GW151226 H1 Strain + Raw Strain Data)
 <img width="877" height="557" alt="firstone" src="https://github.com/user-attachments/assets/d406db2a-8b10-4f9d-95bb-ce7e9a361e2a" />
 
 ---
