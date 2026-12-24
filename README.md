@@ -11,7 +11,9 @@ Since there are no tutorials for doing LIGO signal processing in JS/HTML, this w
 ## Visualization on Version 2.0 (Raw Data + Zoom without filtering or FFT)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
-## Version 1.0 (Static Images)
+## Version 1.0 (Static Images - GW151226 H1 Strain)
+<img width="877" height="557" alt="firstone" src="https://github.com/user-attachments/assets/d406db2a-8b10-4f9d-95bb-ce7e9a361e2a" />
+
 ---
 
 ## Event Catalog & Interferometer Identification
