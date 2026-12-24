@@ -5,7 +5,8 @@ Since there are no tutorials for doing LIGO signal processing in JS/HTML, this w
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
 ## Visualization on Version 3.1 (FFT mirroring across Nyquist frequency)
-<img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/98c29079-1f24-4e47-bea1-2af2920f5b99" />
+<img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
+
 
 ## Visualization on Version 2.0 (Raw Data + Zoom without filtering or FFT)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
