@@ -1,4 +1,4 @@
-## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2...
+## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2. (Part 1)
 Since there are no tutorials for strain processing in LIGO data with pure JS/HTML/CSS, this was an unconventional project and required multiple iterations. I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Science Center (GWOSC) datasets that hold strain data from LIGO, Virgo, KAGRA, and GEO600 laser interferometers. I also built the local project with Windows Notepad and experimented on Google Sites before uploading on GitHub. 
 
 ## Visualization on Version 3.2 (FFT + linear scale (needs to be log) + no windowing)
