@@ -3,7 +3,7 @@ I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Scien
 
 
 
-## Visualization on Version 3.2 (FFT + linear scale (needs to be log) + no windowing)
+## Visualization on Version 3.2 (FFT + linear scale (needs to be log) + no windowing) - Still needs notch filters for violin modes and Tukey/Hann window
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
 ## Visualization on Version 3.0/3.1 (Attempting my first FFT on raw data lead to mirroring at 1,024 Hz...)
