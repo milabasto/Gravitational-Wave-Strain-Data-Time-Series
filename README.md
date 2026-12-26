@@ -34,7 +34,7 @@ You can click on the event name in the catalog for more information. Each file i
 
 ### Sampling Rate
 
-LIGO samples data at either 4,096 Hz or 16,384 Hz (2^12 or 2^14 measurements every second) as powers of two are more computationally efficient and cover the entire sensitivity range for most black hole mergers. The code written for the CSV sample works only on 4,096 Hz due to browser limitations as 16,384 Hz led to constant crashes.
+The code written for the CSV sample works only on 4,096 Hz due to browser limitations as 16,384 Hz led to constant crashes.
 
 ### Prototype Version 2.0 + Version 3.1
 
