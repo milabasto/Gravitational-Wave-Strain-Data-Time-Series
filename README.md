@@ -67,6 +67,8 @@ Chassande-Mottin, Eric. "Data Analysis Methods for Gravitational Waves." Interdi
 
 "Developers." chartjs-plugin-zoom, Chart.js, 16 Nov. 2021, www.chartjs.org/chartjs-plugin-zoom/guide/developers.html. Accessed Nov. 2026.
 
+"Discrete-Time Signal Processing." 3rd ed., Massachusetts Institute of Technology, MIT OpenCourseWare, Accessed Dec. 2026.
+
 "Event List." Gravitational Wave Open Science Center, LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration, gwosc.org/eventapi/html/allevents/. Accessed Nov. 2026.
 
 "Gravitational Waves." LISA Pathfinder, European Space Agency, www.cosmos.esa.int/web/lisa-pathfinder/gravitational-waves. Accessed Nov. 2026.
