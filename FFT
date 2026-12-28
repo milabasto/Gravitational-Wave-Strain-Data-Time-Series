@@ -1,3 +1,4 @@
+
 FFT References:
 
 Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. Accessed Dec. 2026.
@@ -7,6 +8,8 @@ Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists
 “Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. Accessed Dec. 2026.
 
 Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm. Accessed Dec. 2026.
+
+"DSP Lecture 11: Radix-2 Fast Fourier Transforms." YouTube, uploaded by Rich Radke, 9 Oct. 2014, www.youtube.com/watch?v=1mVbZLHLaf0.
 
 National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. Accessed Dec. 2026.
 
