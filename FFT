@@ -1,68 +1,77 @@
-## Updated References
+FFT References:
 
-> [!NOTE]
-> Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. Accessed Dec. 2026.
->
-> Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. Accessed Dec. 2026.
->
-> “Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. Accessed Dec. 2026.
->
-> Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm. Accessed Dec. 2026.
->
-> National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. Accessed Dec. 2026.
+Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. Accessed Dec. 2026.
 
----
+Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. Accessed Dec. 2026.
 
-## FFT without filtering (Version 3.1)
+“Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. Accessed Dec. 2026.
 
-> [!IMPORTANT]
-> - Since LIGO strain data h(t) consists of real numbers, FFT mirrors itself around the Nyquist frequency (half the sampling rate). Upper boundary at 2,185 Hz is acting as the mirror edge, which is why 531 Hz + 1648 Hz = 2179 Hz and 788 Hz + 1367 Hz = 2155 Hz.  There is also a 0 Hz Peak because raw LIGO data has massive low frequency seismic noise.
-> - Spectral Leakage - A chunk of time series data is equivalent to applying a rectangular window. 
-> - Real LIGO Violin Modes - The remaining peaks, specifically around 500–530 Hz and 788 Hz, are actual physical features in LIGO data and they are the resonant modes.
+Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm. Accessed Dec. 2026.
 
----
+National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. Accessed Dec. 2026.
 
-## Other
 
-> [!TIP]
-> ### Sampling Rate
-> I used a sampling rate of 4,096 Hz. A standard 32 second strain file contains 32 times 4,096 = 131,072 data points. 
-> Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,096 Hz
->
-> Sampling rate is for Nyquist frequency while recording duration (32 seconds) is for frequency resolution. Frequency resolution depends on how long you record, not how frequent you sample. 
 
-> [!NOTE]
-> ### Nyquist frequency
-> This would be the highest frqeuency that can be reconstructed. To keep the visualization working, a downsampled dataset would lower the Nyquist frqeuency. 
 
-> [!NOTE]
-> ### Aliasing
-> If a signal contains frequencies higher than 2,048 Hz, it cannot measure fast enough which leads to aliasing.
-> Essentially higher frequencies can be disguised as lower frequencies. GWOSC already applies a anti aliasing filter around 1,700-2,000 Hz. 
 
-> [!NOTE]
-> ### GW Range
-> Most binary black hole merges chirp between 35 Hz to 350 Hz. Since 350 Hz is less than 2,048 Hz, the 4,096 Hz dataset still captures the full merger. 
-> However, since my program has a max element display of 70,000, it would skip about every second data point. The new Nyquist frequency would be 1,024 Hz. 
 
-> [!NOTE]
-> ### Fourier Transform
-> Raw data led to a spike around 0 Hz since 0 Hz is the average of the sliced time series window. However, processed data shouldn't have a spike at 0 Hz.
-> Spikes are present from detector noise and spectral leakage.
 
-> [!NOTE]
-> ### FFT (Fast Fourier Transform)
-> An algorithm that calculates discrete fourier transform much faster. FFT is also a divide and conquer algorithm with O(n log n) efficiency.
-> It splits a array of size n into two smaller arrays of size n/2, separating the even index coefficients, and odd indeed coefficients and recursively computes DFT on both even and odd subarray until reaching base cases of size 1. 
-> Then it merges the two half sized DFT into a full size array in O(n). 
 
-> [!NOTE]
-> ### DFT
 
-> [!NOTE]
-> ### PSD (Power Spectral Density)
-> If you wanted to see the signal’s power distributed across different frequencies, PSD tells us how much signal power is present per unit of frequency. 
 
-> [!NOTE]
-> ### Overall graph
-> The graph is showing the alternating stretch and squeeze over time. The x-axis is the sample index. LIGO measures the laser thousands of times per second so each index is a snapshot in time. The y-axis is the signal amplitude which is the differential strain. A positive peak means that the first arm is at maximum stretch while the second arm is at maximum squeeze. A value of zero means there is no stretch. A negative peak is when the first arm is at maximum squeeze.
+
+
+
+FFT without filtering (Version 3.1)
+
+Since LIGO strain data h(t) consists of real numbers, FFT mirrors itself around the Nyquist frequency (half the sampling rate). Upper boundary at 2,185 Hz is acting as the mirror edge, which is why 531 Hz + 1648 Hz = 2179 Hz and 788 Hz + 1367 Hz = 2155 Hz. There is also a 0 Hz Peak because raw LIGO data has massive low frequency seismic noise.
+Spectral Leakage - A chunk of time series data is equivalent to applying a rectangular window.
+Real LIGO Violin Modes - The remaining peaks, specifically around 500–530 Hz and 788 Hz, are actual physical features in LIGO data and they are the resonant modes.
+
+
+
+
+
+
+
+
+
+
+
+
+Other:
+
+Sampling Rate - I used a sampling rate of 4,096 Hz. A standard 32 second strain file contains 32 times 4,096 = 131,072 data points.
+Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,096 Hz
+Sampling rate is for Nyquist frequency while recording duration (32 seconds) is for frequency resolution. Frequency resolution depends on how long you record, not how frequent you sample.
+Nyquist frequency - This would be the highest frqeuency that can be reconstructed. To keep the visualization working, a downsampled dataset would lower the Nyquist frqeuency.
+
+
+
+Aliasing - If a signal contains frequencies higher than 2,048 Hz, it cannot measure fast enough which leads to aliasing.
+Essentially higher frequencies can be disguised as lower frequencies. GWOSC already applies a anti aliasing filter around 1,700-2,000 Hz.
+
+
+
+GW Range - Most binary black hole merges chirp between 35 Hz to 350 Hz. Since 350 Hz is less than 2,048 Hz, the 4,096 Hz dataset still captures the full merger.
+However, since my program has a max element display of 70,000, it would skip about every second data point. The new Nyquist frequency would be 1,024 Hz.
+
+
+
+Fourier Transform - Raw data led to a spike around 0 Hz since 0 Hz is the average of the sliced time series window. However, processed data shouldn't have a spike at 0 Hz.
+Spikes are present from detector noise and spectral leakage.
+
+
+
+
+
+FFT (Fast Fourier Transform)- An algorithm that calculates discrete fourier transform much faster. FFT is also a divide and conquer algorithm with O(n log n) efficiency.
+It splits a array of size n into two smaller arrays of size n/2, separating the even index coefficients, and odd indeed coefficients and recursively computes DFT on both even and odd subarray until reaching base cases of size 1.
+Then it merges the two half sized DFT into a full size array in O(n).
+
+
+PSD (Power Spectral Density)- If you wanted to see the signal’s power distributed across different frequencies, PSD tells us how much signal power is present per unit of frequency.
+
+
+
+Overall graph - The graph is showing the alternating stretch and squeeze over time. The x-axis is the sample index. LIGO measures the laser thousands of times per second so each index is a snapshot in time. The y-axis is the signal amplitude which is the differential strain. A positive peak means that the first arm is at maximum stretch while the second arm is at maximum squeeze. A value of zero means there is no stretch. A negative peak is when the first arm is at maximum squeeze. 
