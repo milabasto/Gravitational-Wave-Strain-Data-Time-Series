@@ -1,9 +1,12 @@
-
-FFT References:
+Addiitional FFT References:
 
 Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. Accessed Dec. 2026.
 
 Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. Accessed Dec. 2026.
+
+Douglas, Brian. “Introduction to the Fourier Transform (Part 1).” YouTube, uploaded by Brian Douglas, 11 Jan. 2013, www.youtube.com/watch?v=1JnayXHhjlg.
+
+Douglas, Brian. “Introduction to the Fourier Transform (Part 2).” YouTube, uploaded by Brian Douglas, 19 Jan. 2013, www.youtube.com/watch?v=kKu6JDqNma8.
 
 “Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. Accessed Dec. 2026.
 
@@ -13,6 +16,7 @@ Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.
 
 National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. Accessed Dec. 2026.
 
+"The Fast Fourier Transform Algorithm." YouTube, uploaded by AllSignalProcessing, 30 Dec. 2012, www.youtube.com/watch?v=EsJGuI7e_ZQ.
 
 
 
