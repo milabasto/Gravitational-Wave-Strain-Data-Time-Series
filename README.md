@@ -62,13 +62,13 @@ Chassande-Mottin, Eric. "Data Analysis Methods for Gravitational Waves." Interdi
 
 "Gravitational Waves." LISA Pathfinder, European Space Agency, www.cosmos.esa.int/web/lisa-pathfinder/gravitational-waves. 
 
-"Gravitational memory effect." Wikipedia, Wikimedia Foundation, 29 Oct. 2026, en.wikipedia.org/wiki/Gravitational_memory_effect.
+"Gravitational memory effect." Wikipedia, Wikimedia Foundation, en.wikipedia.org/wiki/Gravitational_memory_effect.
 
 Gravitational Wave Open Science Center. Introduction to GWOSC Data Files. Google Colab, colab.research.google.com/github/gwosc-tutorial/introduction_gwosc_data/blob/main/. 
 
 Gravitational Wave Open Science Center (GWOSC). "index.ipynb." quickview, version 0.10, GitHub, Dec. 2024, github.com/gwosc-tutorial/quickview/blob/master/index.ipynb. 
 
-"Indexed collections." MDN Web Docs, Mozilla, 23 Nov. 2026, developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections. 
+"Indexed collections." MDN Web Docs, Mozilla, developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections. 
 
 Langgin, Rachel R. "Tutorials." Rachel R. Langgin, 2026, rachellanggin.com/tutorials/. 
 
@@ -76,9 +76,9 @@ Langgin, Rachel R. "Tutorials." Rachel R. Langgin, 2026, rachellanggin.com/tutor
 
 LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration. "Gravitational-Wave Transient Catalog (GWTC)." Gravitational Wave Open Science Center, gwosc.org/eventapi/html/GWTC/. 
 
-"Performance." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/general/performance.html. 
+"Performance." Chart.js, www.chartjs.org/docs/latest/general/performance.html. 
 
-"Scatter Chart." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/charts/scatter.html. 
+"Scatter Chart." Chart.js, www.chartjs.org/docs/latest/charts/scatter.html. 
 
 _____________________________________________________
 
