@@ -103,6 +103,20 @@ Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.
 
 National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. Accessed Dec. 2026.
 
+_____________________________________________________________
+
+More on peaks after FFT
+
+"O1 Instrumental Lines." Gravitational Wave Open Science Center, gwosc.org/o1speclines/. Accessed Dec. 2026.
+
+
+
+
+
+
+
+
+
 "The Fast Fourier Transform Algorithm." YouTube, uploaded by AllSignalProcessing, 30 Dec. 2012, www.youtube.com/watch?v=EsJGuI7e_ZQ.
 
 
