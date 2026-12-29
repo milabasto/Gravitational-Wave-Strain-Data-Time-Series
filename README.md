@@ -86,7 +86,7 @@ Fourier and More References
 
 Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. 
 
-Collings, Iain. "What is the Fourier Transform? ("Brilliant explanation!")" YouTube, uploaded by Iain Explains Signals, Systems, and Digital Comms, 16 Mar. 2021, www.youtube.com/watch?v=G74t5az6PLo.
+Collings, Iain. "What is the Fourier Transform?" YouTube, uploaded by Iain Explains Signals, Systems, and Digital Comms, 16 Mar. 2021, www.youtube.com/watch?v=G74t5az6PLo.
 
 Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. 
 
