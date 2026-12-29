@@ -1,6 +1,6 @@
 ## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2. (Part 1)
 
-I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Science Center (GWOSC) datasets that hold strain data from LIGO, Virgo, KAGRA, and GEO600 laser interferometers for fun. Original datasets were of HDF5 file type so I had to convert into a browser readable CSV format of 131,072 samples per 32 second window to parse. I also messed around locally with Windows Notepad and experimented on Google Sites.
+I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Science Center (GWOSC) datasets that hold strain data from LIGO, Virgo, KAGRA, and GEO600 laser interferometers for fun. Original datasets were of HDF5 file type so I had to convert into a browser readable CSV format of 131,072 samples per 32 second window. I also messed around locally with Windows Notepad and experimented on Google Sites.
 
 
 
