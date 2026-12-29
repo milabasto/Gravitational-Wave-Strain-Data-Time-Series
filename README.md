@@ -9,7 +9,7 @@ My current graph was actually close to real known LIGO peaks and had spikes at 8
 
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
-## Visualization on Version 3.0/3.1 (Attempting my first FFT on raw data lead to mirroring at 1,024 Hz...Nyquist mirroring!)
+## Visualization on Version 3.0/3.1 (Attempting my first FFT on raw data lead to mirroring at 1,024 Hz...Nyquist mirroring...)
 I accidentally plotted both sides of the FFT because standard FFT algorithms return both positive and negative frequencies. I didn't truncate the array at N/2 + 1 (Nyquist limit) to keep only the positive spectrum. 
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
