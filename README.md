@@ -23,22 +23,9 @@ GWOSC (Gravitational Wave Open Science Center) is the official public repository
 
 You can click on the event name in the catalog for more information. Each file is tagged with the corresponding interferometer. H1 - LIGO Hanford, L1 - LIGO Livingston, V1 - Virgo, K1 - KAGRA, G1 - GEO600, etc. H1 = Primary Interferometer (4 km) , H2 = Secondary Interferometer (2km) for LIGO Hanford, etc.
 
----
 
 
 
-
-## Limitations
-
-> **Limitations:** h(t) is heavily dominated by noise. Almost all of the numbers in raw strain data located in the file are noise from earthquakes, ocean waves, laser fluctuations, etc. As a result, different techniques and filters must be used to extract and isolate the gravitational wave chirp and both Prototype 1.0 and 2.0 graphs displayed contain noise. Strain data also includes a list of consecutive amplitudes where each sample advanced by a fixed timestep based on the sampling rate.
-
-### Sampling Rate
-
-The code written for the CSV sample works only on 4,096 Hz due to browser limitations as 16,384 Hz led to constant crashes.
-
-### Prototype Version 2.0 + Version 3.1
-
-Prototype Version 2.0 (as of Nov 2026) contains no filtering or noise reduction so currently the graph displays noise. Typically, features like bandpass filtering, whitening, and others are utilized to visualize the actual chirp from a passing gravitational wave. Version 3.1 (as of Dec 2026) includes FFT. 
 
 ---
 
