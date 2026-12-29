@@ -54,70 +54,62 @@ Callister, Thomas. "An Intro to Gravitational-Wave Astronomy." Data Science Inst
 
 Chassande-Mottin, Eric. "Data Analysis Methods for Gravitational Waves." Interdisciplinary Time Series Workshop, June 2016, Paris, France. Indico, indico.in2p3.fr/event/13186/contributions/13381/attachments/11265/13897/EricChassandeMottin-InterdisciplinaryTimeSeriesWorkshop-ParisJun2016.pdf.
 
-"Developers." chartjs-plugin-zoom, Chart.js, 16 Nov. 2021, www.chartjs.org/chartjs-plugin-zoom/guide/developers.html. Accessed Nov. 2026.
+"Developers." chartjs-plugin-zoom, Chart.js, 16 Nov. 2021, www.chartjs.org/chartjs-plugin-zoom/guide/developers.html. 
 
-"Discrete-Time Signal Processing." 3rd ed., Massachusetts Institute of Technology, MIT OpenCourseWare, Accessed Dec. 2026.
+"Discrete-Time Signal Processing." 3rd ed., Massachusetts Institute of Technology, MIT OpenCourseWare, 
 
-"Event List." Gravitational Wave Open Science Center, LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration, gwosc.org/eventapi/html/allevents/. Accessed Nov. 2026.
+"Event List." Gravitational Wave Open Science Center, LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration, gwosc.org/eventapi/html/allevents/. 
 
-"Gravitational Waves." LISA Pathfinder, European Space Agency, www.cosmos.esa.int/web/lisa-pathfinder/gravitational-waves. Accessed Nov. 2026.
+"Gravitational Waves." LISA Pathfinder, European Space Agency, www.cosmos.esa.int/web/lisa-pathfinder/gravitational-waves. 
 
 "Gravitational memory effect." Wikipedia, Wikimedia Foundation, 29 Oct. 2026, en.wikipedia.org/wiki/Gravitational_memory_effect.
 
-Gravitational Wave Open Science Center. Introduction to GWOSC Data Files. Google Colab, colab.research.google.com/github/gwosc-tutorial/introduction_gwosc_data/blob/main/. Accessed Nov. 2026.
+Gravitational Wave Open Science Center. Introduction to GWOSC Data Files. Google Colab, colab.research.google.com/github/gwosc-tutorial/introduction_gwosc_data/blob/main/. 
 
-Gravitational Wave Open Science Center (GWOSC). "index.ipynb." quickview, version 0.10, GitHub, Dec. 2024, github.com/gwosc-tutorial/quickview/blob/master/index.ipynb. Accessed Nov. 2026.
+Gravitational Wave Open Science Center (GWOSC). "index.ipynb." quickview, version 0.10, GitHub, Dec. 2024, github.com/gwosc-tutorial/quickview/blob/master/index.ipynb. 
 
-"Indexed collections." MDN Web Docs, Mozilla, 23 Nov. 2026, developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections. Accessed Nov. 2026.
+"Indexed collections." MDN Web Docs, Mozilla, 23 Nov. 2026, developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections. 
 
-Langgin, Rachel R. "Tutorials." Rachel R. Langgin, 2026, rachellanggin.com/tutorials/. Accessed Nov. 2026.
+Langgin, Rachel R. "Tutorials." Rachel R. Langgin, 2026, rachellanggin.com/tutorials/. 
 
-"Learning Path." Gravitational Wave Open Science Center, gwosc.org/path/. Accessed Nov. 2026.
+"Learning Path." Gravitational Wave Open Science Center, gwosc.org/path/. 
 
-LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration. "Gravitational-Wave Transient Catalog (GWTC)." Gravitational Wave Open Science Center, gwosc.org/eventapi/html/GWTC/. Accessed Nov. 2026.
+LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration. "Gravitational-Wave Transient Catalog (GWTC)." Gravitational Wave Open Science Center, gwosc.org/eventapi/html/GWTC/. 
 
-"Performance." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/general/performance.html. Accessed Nov. 2026.
+"Performance." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/general/performance.html. 
 
-"Scatter Chart." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/charts/scatter.html. Accessed Nov. 2026.
+"Scatter Chart." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/charts/scatter.html. 
 
 _____________________________________________________
 
-Fourier and More References (Updated Dec)
+Fourier and More References
 
 
-Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. Accessed Dec. 2026.
+Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. 
 
 Collings, Iain. "What is the Fourier Transform? ("Brilliant explanation!")" YouTube, uploaded by Iain Explains Signals, Systems, and Digital Comms, 16 Mar. 2021, www.youtube.com/watch?v=G74t5az6PLo.
 
-Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. Accessed Dec. 2026.
+Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. 
 
 Douglas, Brian. “Introduction to the Fourier Transform (Part 1).” YouTube, uploaded by Brian Douglas, 11 Jan. 2013, www.youtube.com/watch?v=1JnayXHhjlg.
 
 Douglas, Brian. “Introduction to the Fourier Transform (Part 2).” YouTube, uploaded by Brian Douglas, 19 Jan. 2013, www.youtube.com/watch?v=kKu6JDqNma8.
 
-“Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. Accessed Dec. 2026.
+“Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. 
 
-Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm. Accessed Dec. 2026.
+Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm. 
 
 "DSP Lecture 11: Radix-2 Fast Fourier Transforms." YouTube, uploaded by Rich Radke, 9 Oct. 2014, www.youtube.com/watch?v=1mVbZLHLaf0.
 
-National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. Accessed Dec. 2026.
+National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. 
 
 _____________________________________________________________
 
 More on peaks after FFT
 
-"O1 Instrumental Lines." Gravitational Wave Open Science Center, gwosc.org/o1speclines/. Accessed Dec. 2026.
+"O1 Instrumental Lines." Gravitational Wave Open Science Center, gwosc.org/o1speclines/. 
 
 
-
-
-
-
-
-
-
-"The Fast Fourier Transform Algorithm." YouTube, uploaded by AllSignalProcessing, 30 Dec. 2012, www.youtube.com/watch?v=EsJGuI7e_ZQ.
 
 
 
