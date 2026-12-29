@@ -42,8 +42,6 @@ GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Fram
 
 ## References
 
-<details>
-
 Abbott, B. P., et al. "Observation of Gravitational Waves from a Binary Black Hole Merger." arXiv, 11 Feb. 2016, https://arxiv.org/pdf/1602.03837.
 
 Baghi, Quentin. "ODW 2026: Signal Processing, Quentin Baghi." YouTube, uploaded by GW Open Data Workshop, 3 May 2026, www.youtube.com/watch?v=IZuvWfzDUok.
