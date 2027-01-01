@@ -55,8 +55,6 @@ GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Fram
 
 ---
 
----
-
 ## Tech Details
 
 Programming Language: JavaScript
