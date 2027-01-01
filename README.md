@@ -3,7 +3,7 @@
 ![Chart.js](https://img.shields.io/badge/Chart.js-Visualization-pink)
 ![GWOSC](https://img.shields.io/badge/Data-GWOSC-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=YOUR_USERNAME.YOUR_REPOSITORY)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=milabasto.GWOSC-v2)
 ![Status](https://img.shields.io/badge/Status-In_Development-orange)
 
 ## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2
