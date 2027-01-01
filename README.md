@@ -9,7 +9,7 @@ My current graph was actually close to real known LIGO peaks and had spikes at 8
 
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
-## Visualization on Version 3.0/3.1 (Attempting my first FFT on raw data lead to mirroring at 1,024 Hz)
+## Visualization on Version 3.0/3.1
 
 This is essentially what my FFT pipeline looks like visually:
 <img width="960" height="720" alt="FFTPipeline (1)" src="https://github.com/user-attachments/assets/826c0b90-afed-4807-b890-93513e067895" />
