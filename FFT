@@ -1,5 +1,7 @@
 Update - Rabbit hole references on Radix 2 variation of FFT:
 
+<img width="960" height="720" alt="FFTPipeline (1)" src="https://github.com/user-attachments/assets/826c0b90-afed-4807-b890-93513e067895" />
+
 (I highly reccomend first starting with the Brian Douglas and Iain Collings videos to gain a conceptual understanding on Fourier Transforms in general):
 
 Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. Accessed Dec. 2026.
