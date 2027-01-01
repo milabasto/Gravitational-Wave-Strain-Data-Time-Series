@@ -91,6 +91,8 @@ LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration. "Gr
 
 "Scatter Chart." Chart.js, www.chartjs.org/docs/latest/charts/scatter.html. 
 
+"TensorFlow.js | Machine Learning for JavaScript Developers." TensorFlow, Google, www.tensorflow.org/js. 
+
 _____________________________________________________
 
 <details>
