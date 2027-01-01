@@ -21,6 +21,9 @@ With corrected var ComplexLimit = ComplexFFT.length/2:
 With original error in var ComplexLimit = ComplexFFT.length there is mirroring and the graph becomes twice as wide:
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
+This is essentially what the FFT pipeline looks like visually:
+<img width="960" height="720" alt="FFTPipeline" src="https://github.com/user-attachments/assets/be701a6b-e594-4cdc-9949-573953cdf2e3" />
+
 
 
 
