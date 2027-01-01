@@ -1,4 +1,4 @@
-## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2. 
+## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2
 
 I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Science Center (GWOSC) datasets for fun. Original datasets were of HDF5 file type so I had to convert into a browser readable CSV format of 131,072 samples per 32 second window. I also messed around locally with Windows Notepad.
 
