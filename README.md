@@ -75,10 +75,6 @@ Chassande-Mottin, Eric. "Data Analysis Methods for Gravitational Waves." Interdi
 
 "Event List." Gravitational Wave Open Science Center, LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration, gwosc.org/eventapi/html/allevents/. 
 
-"Gravitational Waves." LISA Pathfinder, European Space Agency, www.cosmos.esa.int/web/lisa-pathfinder/gravitational-waves. 
-
-"Gravitational memory effect." Wikipedia, Wikimedia Foundation, en.wikipedia.org/wiki/Gravitational_memory_effect.
-
 Gravitational Wave Open Science Center. Introduction to GWOSC Data Files. Google Colab, colab.research.google.com/github/gwosc-tutorial/introduction_gwosc_data/blob/main/. 
 
 Gravitational Wave Open Science Center (GWOSC). "index.ipynb." quickview, version 0.10, GitHub, Dec. 2024, github.com/gwosc-tutorial/quickview/blob/master/index.ipynb. 
