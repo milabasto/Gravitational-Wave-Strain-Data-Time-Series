@@ -55,6 +55,20 @@ GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Fram
 
 ---
 
+---
+
+## Tech Details
+
+Programming Language: JavaScript
+Front End: HTML5, CSS3
+Data Visualization: Chart.js
+Scientific Computing: TensorFlow.js
+Numerical Precision: Decimal.js
+Data Source: GWOSC
+
+
+---
+
 ## References
 
 Abbott, B. P., et al. "Observation of Gravitational Waves from a Binary Black Hole Merger." arXiv, 11 Feb. 2016, https://arxiv.org/pdf/1602.03837.
