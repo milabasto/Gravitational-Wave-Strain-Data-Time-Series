@@ -3,7 +3,7 @@
 I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Science Center (GWOSC) datasets for fun. Original datasets were of HDF5 file type so I had to convert into a browser readable CSV format of 131,072 samples per 32 second window. I also messed around locally with Windows Notepad.
 
 
-## Visualization on Version 3.2 (FFT + linear scale (needs to be log) + no windowing) - Still needs notch filters for violin modes and Tukey/Hann window
+## Visualization on Version 3.2 (FFT + basic filter + linear scale (needs to be log) + no windowing) - Still needs notch filters for violin modes and Tukey/Hann window
 My current graph was actually close to real known LIGO peaks and had spikes at 8 Hz (noise), 36 Hz (LIGO Pcal system), 60 Hz (exact US AC power line interference!) , 332 Hz (LIGO Pcal system), 504 Hz (violin mode), 996 Hz (second harmonic), 1,484 Hz (third harmonic). Official H1 LIGO peaks can be found [here.](https://gwosc.org/o1speclines/)
 
 
