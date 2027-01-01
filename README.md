@@ -5,8 +5,6 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ## Gravitational Wave Strain Data Visualization Prototypes 1.0 to 3.2
-### An interactive JS project for processing and visualizing gravitational wave strain data
-
 I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Science Center (GWOSC) datasets. GWOSC datasets were of HDF5 file type so I had to convert into a browser readable CSV format of 131,072 samples per 32 second window. I also worked around locally with this project.
 
 
