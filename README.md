@@ -56,14 +56,12 @@ GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Fram
 ---
 
 ## Tech Details
-
-Programming Language: JavaScript
-Front End: HTML5, CSS3
-Data Visualization: Chart.js
-Scientific Computing: TensorFlow.js
-Numerical Precision: Decimal.js
-Data Source: GWOSC
-
+- **Programming Language:** JavaScript
+- **Front End:** HTML5, CSS3
+- **Data Visualization:** Chart.js
+- **Scientific Computing:** TensorFlow.js
+- **Numerical Precision:** Decimal.js
+- **Data Source:** GWOSC
 
 ---
 
