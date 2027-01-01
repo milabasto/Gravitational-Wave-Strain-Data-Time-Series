@@ -15,11 +15,13 @@ Essentially, a frequency bin is one individual frequency measurement with FFT. W
 FFT produces a complex number for every frequency bin. Using TensorFlow.js, you get an array of real of bin 0, imaginary of bin 0, real of bin 1...
 ComplexLimit should have the corrected number of frequency bins by dividing with two.
 
-With var ComplexLimit = ComplexFFT.length:
-<img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
-
 With corrected var ComplexLimit = ComplexFFT.length/2:
 <img width="750" height="497" alt="correctfft" src="https://github.com/user-attachments/assets/2ffc70c3-327d-462b-9b0e-bccea5a3541c" />
+
+
+With original error in var ComplexLimit = ComplexFFT.length there is mirroring:
+<img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
+
 
 
 
