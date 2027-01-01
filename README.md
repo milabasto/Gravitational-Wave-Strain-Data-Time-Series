@@ -11,7 +11,10 @@ My current graph was actually close to real known LIGO peaks and had spikes at 8
 
 ## Visualization on Version 3.0/3.1 (Attempting my first FFT on raw data lead to mirroring at 1,024 Hz)
 
-This was caused by an error since var ComplexLimit = ComplexFFT.length should be var ComplexLimit = ComplexFFT.length/2
+This was caused by an error since var ComplexLimit = ComplexFFT.length should be var ComplexLimit = ComplexFFT.length/2.
+Essentially, a frequency bin is one individual frequency measurement with FFT. With 32 seconds of GWOSC data, there would be thousands of measurement points. 
+FFT produces a complex number for every frequency bin. Using TensorFlow.js, you get an array of real of bin 0, imaginary of bin 0, real of bin 1...
+ComplexLimit should have the corrected number of frequency bins in dividing by two.
 
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
