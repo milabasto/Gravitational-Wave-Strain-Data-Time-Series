@@ -81,35 +81,32 @@ LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration. "Gr
 
 _____________________________________________________
 
-Fourier and More References
+<details>
+<summary><b>Fourier and More References</b></summary>
+<br>
 
+- Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” *Engineering LibreTexts*, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT.
 
-Burrus, C. Sidney. “Basic Cooley-Tukey FFT.” Engineering LibreTexts, https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fast_Fourier_Transforms_(Burrus)/08%3A_The_Cooley-Tukey_Fast_Fourier_Transform_Algorithm/8.02%3A_Basic_Cooley-Tukey_FFT. 
+- Collings, Iain. "What is the Fourier Transform?" *YouTube*, uploaded by Iain Explains Signals, Systems, and Digital Comms, 16 Mar. 2021, https://youtube.com.
 
-Collings, Iain. "What is the Fourier Transform?" YouTube, uploaded by Iain Explains Signals, Systems, and Digital Comms, 16 Mar. 2021, www.youtube.com/watch?v=G74t5az6PLo.
+- Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” *Computing in Science & Engineering*, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts.
 
-Donnelly, D., and B. W. Rust. “The Fast Fourier Transform for Experimentalists, Part I: Concepts.” Computing in Science & Engineering, 2005. National Institute of Standards and Technology, https://www.nist.gov/publications/fast-fourier-transform-experimentalists-part-i-concepts. 
+- Douglas, Brian. “Introduction to the Fourier Transform (Part 1).” *YouTube*, uploaded by Brian Douglas, 11 Jan. 2013, https://youtube.com.
 
-Douglas, Brian. “Introduction to the Fourier Transform (Part 1).” YouTube, uploaded by Brian Douglas, 11 Jan. 2013, www.youtube.com/watch?v=1JnayXHhjlg.
+- Douglas, Brian. “Introduction to the Fourier Transform (Part 2).” *YouTube*, uploaded by Brian Douglas, 19 Jan. 2013, https://youtube.com.
 
-Douglas, Brian. “Introduction to the Fourier Transform (Part 2).” YouTube, uploaded by Brian Douglas, 19 Jan. 2013, www.youtube.com/watch?v=kKu6JDqNma8.
+- “Cooley-Tukey FFT.” *Algorithm Archive*, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html.
 
-“Cooley-Tukey FFT.” Algorithm Archive, https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html. 
+- Cornell University. “The Cooley-Tukey FFT.” *Cornell University*, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm.
 
-Cornell University. “The Cooley-Tukey FFT.” Cornell University, https://www.cs.cornell.edu/courses/cs621/Books/FFT/TClong.htm. 
+- "DSP Lecture 11: Radix-2 Fast Fourier Transforms." *YouTube*, uploaded by Rich Radke, 9 Oct. 2014, https://youtube.com.
 
-"DSP Lecture 11: Radix-2 Fast Fourier Transforms." YouTube, uploaded by Rich Radke, 9 Oct. 2014, www.youtube.com/watch?v=1mVbZLHLaf0.
+- National Instruments. “Understanding FFTs and Windowing.” *NI*, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html.
 
-National Instruments. “Understanding FFTs and Windowing.” NI, https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/understanding-ffts-and-windowing.html. 
+---
 
-_____________________________________________________________
+### More on peaks after FFT
 
-More on peaks after FFT
-
-"O1 Instrumental Lines." Gravitational Wave Open Science Center, gwosc.org/o1speclines/. 
-
-
-
-
+- "O1 Instrumental Lines." *Gravitational Wave Open Science Center*, https://gwosc.org.
 
 </details>
