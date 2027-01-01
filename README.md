@@ -11,7 +11,8 @@ My current graph was actually close to real known LIGO peaks and had spikes at 8
 
 ## Visualization on Version 3.0/3.1 (Attempting my first FFT on raw data lead to mirroring at 1,024 Hz)
 
-This was caused by an error since var ComplexLimit = ComplexFFT.length should be var ComplexLimit = ComplexFFT.length/2;
+This was caused by an error since var ComplexLimit = ComplexFFT.length should be var ComplexLimit = ComplexFFT.length/2
+
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
 
