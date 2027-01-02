@@ -39,7 +39,7 @@ With original error in var ComplexLimit = ComplexFFT.length there is mirroring a
 ## Visualization on Version 2.0 (Raw Data + Zoom Feature with Chart.js)
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
-My data visualization pipeline can be explained visually with this simplified model:
+Simplified model of my data visualization pipeline:
 <img width="960" height="720" alt="CSV Pipeline (1)" src="https://github.com/user-attachments/assets/c06d2a5a-c7a2-44b4-b806-15157850b84c" />
 
 
