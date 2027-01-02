@@ -76,7 +76,7 @@ GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Fram
 - **Data Source:** GWOSC
 
 ---
-
+<details>
 <summary><b>Main References</b></summary>
 <br>
 
