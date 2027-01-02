@@ -10,8 +10,7 @@ I worked with 4,096 Hz data with JS/HTML/CSS using Gravitational Wave Open Scien
 
 
 ## Visualization on Version 3.2 (FFT + basic filter + linear scale (needs to be log) + no windowing) - Still needs notch filters for violin modes and Tukey/Hann window
-My current graph was actually close to real known LIGO peaks and had spikes at 8 Hz (noise), 36 Hz (LIGO Pcal system), 60 Hz (exact US AC power line interference) , 332 Hz (LIGO Pcal system), 504 Hz (violin mode), 996 Hz (second harmonic), 1,484 Hz (third harmonic). Official H1 LIGO peaks can be found [here.](https://gwosc.org/o1speclines/). The graph appears squished since the y axis is on a linear scale which forces the chart to zoom out. The signal has currently has a burst of low frequency noise. 
-
+My current graph was actually close to real known LIGO peaks and had spikes at 8 Hz (noise), 36 Hz (LIGO Pcal system), 60 Hz (exact US AC power line interference) , 332 Hz (LIGO Pcal system), 504 Hz (violin mode), 996 Hz (second harmonic), 1,484 Hz (third harmonic). Official H1 LIGO peaks can be found [here.](https://gwosc.org/o1speclines/). 
 
 <img width="1355" height="961" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
 
@@ -22,6 +21,8 @@ My FFT pipeline can be represented like this:
 
 A frequency bin is one individual frequency measurement with FFT. Since I am using 32 seconds of GWOSC data, there would be thousands of measurement points. FFT produces a complex number for every frequency bin and TensorFlow.js gives an array of real of bin 0, imaginary of bin 0, real of bin 1...
 ComplexLimit should have the corrected number of frequency bins by dividing with two.
+
+The frequency graph appears squished since the y axis is on a linear scale which forces the chart to zoom out. The signal has currently has a burst of low frequency noise. 
 
 Corrected var ComplexLimit = ComplexFFT.length/2. However, the frequency should be max Nyquist 2,048 Hz which is corrected later in V3.2.
 <img width="750" height="497" alt="correctfft" src="https://github.com/user-attachments/assets/2ffc70c3-327d-462b-9b0e-bccea5a3541c" />
