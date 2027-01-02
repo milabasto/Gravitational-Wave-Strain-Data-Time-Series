@@ -27,7 +27,7 @@ With corrected var ComplexLimit = ComplexFFT.length/2:
 <img width="750" height="497" alt="correctfft" src="https://github.com/user-attachments/assets/2ffc70c3-327d-462b-9b0e-bccea5a3541c" />
 
 
-With original error in var ComplexLimit = ComplexFFT.length there is mirroring and the graph becomes twice as wide:
+With original error in var ComplexLimit = ComplexFFT.length there is mirroring and the graph becomes twice as wide instead of displaying just the unique frequency bins up to the Nyquist limit of 2,048 Hz:
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
 
