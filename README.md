@@ -28,7 +28,7 @@ Corrected var ComplexLimit = ComplexFFT.length/2. However, the frequency should 
 <img width="750" height="497" alt="correctfft" src="https://github.com/user-attachments/assets/2ffc70c3-327d-462b-9b0e-bccea5a3541c" />
 
 
-Original error in V3.0 as with var ComplexLimit = ComplexFFT.length there is mirroring and the graph becomes twice as wide:
+Original error in V3.0 as with var ComplexLimit = ComplexFFT.length there is mirroring and graph becomes twice as wide:
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
 
