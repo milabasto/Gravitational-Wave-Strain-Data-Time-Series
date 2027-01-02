@@ -23,7 +23,7 @@ My FFT pipeline can be represented like this:
 A frequency bin is one individual frequency measurement with FFT. Since I am using 32 seconds of GWOSC data, there would be thousands of measurement points. FFT produces a complex number for every frequency bin and TensorFlow.js gives an array of real of bin 0, imaginary of bin 0, real of bin 1...
 ComplexLimit should have the corrected number of frequency bins by dividing with two.
 
-With corrected var ComplexLimit = ComplexFFT.length/2. However, the frequency should be up to Nyquist of 2,048 Hz which is corrected in V3.2:
+With corrected var ComplexLimit = ComplexFFT.length/2. However, the frequency should be max Nyquist 2,048 Hz which is corrected in V3.2:
 <img width="750" height="497" alt="correctfft" src="https://github.com/user-attachments/assets/2ffc70c3-327d-462b-9b0e-bccea5a3541c" />
 
 
