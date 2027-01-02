@@ -17,7 +17,7 @@ My current graph was actually close to real known LIGO peaks and had spikes at 8
 
 ## Visualization on Version 3.0/3.1
 
-My FFT pipeline in code can be represented visually:
+My FFT pipeline can be represented like this:
 <img width="960" height="720" alt="FFTPipeline (1)" src="https://github.com/user-attachments/assets/826c0b90-afed-4807-b890-93513e067895" />
 
 A frequency bin is one individual frequency measurement with FFT. Since I am using 32 seconds of GWOSC data, there would be thousands of measurement points. FFT produces a complex number for every frequency bin and TensorFlow.js gives an array of real of bin 0, imaginary of bin 0, real of bin 1...
