@@ -23,11 +23,11 @@ My FFT pipeline can be represented like this:
 A frequency bin is one individual frequency measurement with FFT. Since I am using 32 seconds of GWOSC data, there would be thousands of measurement points. FFT produces a complex number for every frequency bin and TensorFlow.js gives an array of real of bin 0, imaginary of bin 0, real of bin 1...
 ComplexLimit should have the corrected number of frequency bins by dividing with two.
 
-With corrected var ComplexLimit = ComplexFFT.length/2:
+With corrected var ComplexLimit = ComplexFFT.length/2 up to Nyquist of 2,048 Hz (capped due to zoom limitations):
 <img width="750" height="497" alt="correctfft" src="https://github.com/user-attachments/assets/2ffc70c3-327d-462b-9b0e-bccea5a3541c" />
 
 
-With original error in var ComplexLimit = ComplexFFT.length there is mirroring and the graph becomes twice as wide instead of displaying just the unique frequency bins up to the Nyquist limit of 2,048 Hz:
+With original error in var ComplexLimit = ComplexFFT.length there is mirroring and the graph becomes twice as wide:
 <img width="750" height="497" alt="fft" src="https://github.com/user-attachments/assets/37335bc4-f9ad-4c0d-8e7e-6392031d9519" />
 
 
